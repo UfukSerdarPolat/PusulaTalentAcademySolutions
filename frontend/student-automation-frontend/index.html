@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Öğrenci Otomasyon Sistemi (Frontend Only)</title>
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/layout.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div id="app">
+    <aside class="sidebar">
+      <div class="brand">Student App</div>
+      <nav id="sidebar"></nav>
+      <div class="theme-toggle">
+        <button id="btnTheme">🌓 Tema</button>
+      </div>
+    </aside>
+    <main class="main">
+      <header class="topbar">
+        <div class="left">
+          <h1 id="pageTitle">Dashboard</h1>
+        </div>
+        <div class="right" id="topbarUser"></div>
+      </header>
+      <section id="view"></section>
+    </main>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

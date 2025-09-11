@@ -1,0 +1,4 @@
+.pill{padding:4px 8px;border-radius:999px;border:1px solid var(--border)}
+.table-actions{display:flex;gap:8px}
+input.small{min-width:140px}
+.select-small{min-width:140px}
